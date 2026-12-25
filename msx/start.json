@@ -1,0 +1,22 @@
+{
+  "name": "Meu Portal",
+  "version": "1.0.0",
+  "parameter": "menu:http://{SERVER}",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,4,3",
+    "color": "msx-glass"
+  },
+  "items": [
+    {
+      "title": "Zuxo Player",
+      "icon": "live-tv",
+      "action": "content:http://msx-view.com/msx/portal.json"
+    },
+    {
+      "title": "Foco Pro",
+      "icon": "play-circle-outline",
+      "action": "link:https://focopro.my"
+    }
+  ]
+}
