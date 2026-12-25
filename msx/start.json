@@ -1,18 +1,5 @@
-
 {
   "name": "Meu Portal",
   "version": "1.0.0",
-  "parameter": "menu:https://{SERVER}",
-  "menu": [
-    {
-      "label": "Zuxo Player",
-      "icon": "live-tv",
-      "action": "content:http://msx-view.com/msx/portal.json"
-    },
-    {
-      "label": "Foco Pro",
-      "icon": "play-circle-outline",
-      "action": "link:https://focopro.my"
-    }
-  ]
+  "parameter": "menu:https://geniusartes-git.github.io/menu.json"
 }
