@@ -1,7 +1,7 @@
 {
   "name": "Meu Portal",
   "version": "1.0.0",
-  "parameter": "menu:https://{SERVER}/msx/start.json",
+  "parameter": "menu:https://{SERVER}",
   "template": {
     "type": "separate",
     "layout": "0,0,4,3",
