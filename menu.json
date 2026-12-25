@@ -1,0 +1,15 @@
+{
+  "headline": "Meu Portal",
+  "menu": [
+    {
+      "label": "Zuxo Player",
+      "icon": "live-tv",
+      "action": "content:http://msx-view.com/msx/portal.json"
+    },
+    {
+      "label": "Foco Pro",
+      "icon": "play-circle-outline",
+      "action": "link:https://focopro.my"
+    }
+  ]
+}
