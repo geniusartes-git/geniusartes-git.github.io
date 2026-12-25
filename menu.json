@@ -4,12 +4,12 @@
     {
       "label": "Zuxo Player",
       "icon": "live-tv",
-      "action": "content:http://msx-view.com/msx/portal.json"
+      "action": "content:https://msx-view.com/msx/portal.json"
     },
     {
       "label": "Foco Pro",
       "icon": "play-circle-outline",
-      "action": "link:https://focopro.my"
+      "action": "content:https://focopro.my"
     }
   ]
 }
