@@ -1,5 +1,5 @@
 {
-  "headline": "Meu Portal",
+  "name": "Meu Portal",
   "menu": [
     {
       "label": "Zuxo Player",
@@ -9,7 +9,7 @@
     {
       "label": "Foco Pro",
       "icon": "play-circle-outline",
-      "action": "content:https://focopro.my"
+      "action": "link:https://focopro.my"
     }
   ]
 }
