@@ -1,10 +1,10 @@
 {
-  "name": "Meu Portal",
+  "headline": "Meu Portal",
   "menu": [
     {
       "label": "Zuxo Player",
       "icon": "live-tv",
-      "action": "content:https://msx-view.com/msx/portal.json"
+      "action": "link:https://msx-view.com"
     },
     {
       "label": "Foco Pro",
